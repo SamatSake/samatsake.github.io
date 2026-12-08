@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kyzaibek Samat | Portfolio</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #24292f;
+  line-height: 1.6;
+  background: white;
+}
+.container {
+  max-width: 950px;
+  width: 90%;
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid #ddd;
+  padding: 18px 0;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+nav a {
+  color: #555;
+  text-decoration: none;
+  margin-left: 15px;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+  padding: 45px 0;
+}
+.profile {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #ddd;
+}
+h1 { font-size: 36px; margin-bottom: 5px; }
+.subtitle { color: #777; font-size: 19px; }
+section {
+  border-top: 1px solid #ddd;
+  padding: 25px 0;
+}
+h2 { font-size: 24px; }
+.project {
+  margin-bottom: 22px;
+}
+.project h3 { margin-bottom: 5px; }
+.tags span {
+  display: inline-block;
+  background: #f1f3f5;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 5px 12px;
+  margin: 4px;
+  font-size: 14px;
+}
+a { color: #0969da; }
+footer {
+  border-top: 1px solid #ddd;
+  padding: 20px 0;
+  color: #777;
+}
+@media(max-width:600px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile {
+    width: 150px;
+    height: 150px;
+  }
+  h1 { font-size: 29px; }
+  nav { flex-direction: column; }
+  nav a { margin: 0 10px 0 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<strong>Kyzaibek Samat</strong>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main class="container">
+
+<div class="hero">
+<img src="profile.jpg" alt="Kyzaibek Samat" class="profile">
+
+<div>
+<h1>Kyzaibek Samat</h1>
+<p class="subtitle">Student | Robotics & AI Enthusiast</p>
+<p>
+Hello! I'm Kyzaibek Samat. I'm interested in robotics,
+artificial intelligence, programming and electronics.
+I enjoy building intelligent robots and developing new technologies.
+</p>
+</div>
+</div>
+
+<section id="about">
+<h2>👋 About Me</h2>
+<p>
+I'm a student passionate about robotics, AI, engineering
+and programming. I enjoy creating real-world projects
+and learning new technologies.
+</p>
+</section>
+
+<section id="skills">
+<h2>🛠 Skills & Interests</h2>
+<div class="tags">
+<span>Arduino</span>
+<span>Raspberry Pi</span>
+<span>Python</span>
+<span>Robotics</span>
+<span>Artificial Intelligence</span>
+<span>Computer Vision</span>
+<span>3D Mapping</span>
+<span>Electronics</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>🚀 Projects</h2>
+
+<div class="project">
+<h3>1. Obstacle-Avoiding Robot Using Arduino</h3>
+<p>Autonomous robot that detects obstacles and avoids collisions using Arduino.</p>
+</div>
+
+<div class="project">
+<h3>2. Obstacle-Avoiding Robot Using Raspberry Pi</h3>
+<p>Autonomous obstacle-avoiding robot powered by Raspberry Pi.</p>
+</div>
+
+<div class="project">
+<h3>3. Sign Language Detection</h3>
+<p>Computer vision system for detecting and recognizing sign language.</p>
+</div>
+
+<div class="project">
+<h3>4. QR-Code Following Drone</h3>
+<p>A drone designed to follow a QR-code target.</p>
+</div>
+
+<div class="project">
+<h3>5. 3D Mapping Rover & Rover with Manipulator</h3>
+<p>Robotic rover for 3D environment mapping and a rover equipped with a robotic manipulator.</p>
+</div>
+
+<div class="project">
+<h3>6. RailCam – Crop Inspection</h3>
+<p>Rail-mounted camera system for monitoring and inspecting crops.</p>
+</div>
+
+<div class="project">
+<h3>7. AI Wheelchair – Intelligent Robot</h3>
+<p>AI-assisted intelligent mobility robot.</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>📫 Contact</h2>
+<p>GitHub: <a href="https://github.com/">My GitHub</a></p>
+<p>Email: your-email@example.com</p>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+© 2026 Kyzaibek Samat
+</div>
+</footer>
+
+</body>
+</html>
